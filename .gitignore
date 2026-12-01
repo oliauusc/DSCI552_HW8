@@ -1,0 +1,17 @@
+# --- OS / editor / tooling junk ---------------------------------------------
+.DS_Store
+.claude/
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+
+# --- Jupyter ----------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Local source material (not part of the submission) ---------------------
+# The submission uses the copies in data/.  The original download folder and
+# the handout PDF stay on disk but out of the repository.
+Homework 8 Data/
+Homework8.pdf
